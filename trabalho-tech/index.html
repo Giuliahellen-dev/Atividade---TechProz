@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Segurança da Informação – TechProz Inc.</title>
+<meta name="description" content="Política de Segurança da Informação da TechFuture Inc. (empresa fictícia): senhas, MFA, criptografia, acessos, backups, treinamentos e dispositivos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#inicio">TechProz Inc.</a>
+  <nav aria-label="Principal">
+    <a href="#contexto">Contexto</a>
+    <a href="#politica">Política</a>
+    <a href="#justificativas">Justificativas</a>
+    <a href="#teste">Teste sua senha</a>
+  </nav>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <p class="lead-in">Tentaram entrar. Não conseguiram. Agora vamos fechar as portas que sobraram.</p>
+    <h1>Política de Segurança da Informação</h1>
+    <p class="sub">Regras claras para proteger os dados de clientes e os projetos da TechProz Inc., em computadores da empresa e em celulares pessoais.</p>
+    <div class="layers" aria-label="Camadas de defesa">
+      <span>Pessoas</span><span>Acesso</span><span>Dispositivos</span><span>Dados</span><span>Recuperação</span>
+    </div>
+  </section>
+
+  <section id="contexto" class="block narrow">
+    <h2>O que aconteceu</h2>
+    <p>Um grupo mal-intencionado tentou invadir os servidores da TechFuture para roubar informações de clientes e de projetos. As defesas atuais barraram a invasão, mas o ataque mostrou que a empresa é um alvo real. Esta política define o que todos devem fazer, todos os dias, para que a próxima tentativa também falhe.</p>
+    <p><strong>Quem deve seguir:</strong> funcionários, estagiários, terceiros e qualquer pessoa que acesse sistemas ou dados da TechFuture, em qualquer dispositivo.</p>
+    <p><strong>O que protegemos:</strong> confidencialidade (só quem precisa vê), integridade (ninguém altera sem autorização) e disponibilidade (os sistemas funcionam quando necessário).</p>
+  </section>
+
+  <section id="politica" class="block">
+    <div class="row-head">
+      <h2>A política</h2>
+      <button id="toggleAll" type="button">Abrir todas</button>
+    </div>
+
+    <details open>
+      <summary><span class="n">1</span>Senhas seguras</summary>
+      <ul>
+        <li>Mínimo de 14 caracteres; frases longas são incentivadas.</li>
+        <li>Proibido reutilizar senhas entre sistemas ou usar senhas vazadas ou óbvias (nome, data de nascimento, "123456").</li>
+        <li>Uso obrigatório de gerenciador de senhas aprovado pela empresa.</li>
+        <li>Troca imediata se houver suspeita de vazamento. Senhas nunca são compartilhadas, anotadas em papel ou enviadas por chat.</li>
+        <li>Bloqueio temporário da conta após 5 tentativas erradas.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary><span class="n">2</span>Autenticação de dois fatores (2FA/MFA)</summary>
+      <ul>
+        <li>Obrigatória para e-mail, VPN, painéis de nuvem, repositórios de código e todo acesso administrativo.</li>
+        <li>Preferência por aplicativo autenticador ou chave física (FIDO2). SMS só como último recurso.</li>
+        <li>Códigos de recuperação guardados no cofre de senhas, nunca no mesmo dispositivo do segundo fator.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary><span class="n">3</span>Criptografia</summary>
+      <ul>
+        <li>Dados em trânsito: TLS 1.2 ou superior em todos os sistemas; VPN para acesso remoto.</li>
+        <li>Dados armazenados: criptografia (AES-256) em servidores, bancos de dados, backups e discos de notebooks.</li>
+        <li>Senhas armazenadas apenas como hash com salt, nunca em texto puro.</li>
+        <li>Chaves criptográficas guardadas separadas dos dados e rotacionadas periodicamente.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary><span class="n">4</span>Controle de acesso</summary>
+      <ul>
+        <li>Princípio do menor privilégio: cada pessoa acessa só o que precisa para o trabalho.</li>
+        <li>Acesso por perfil (RBAC), aprovado pelo gestor e registrado.</li>
+        <li>Revisão trimestral das permissões; desligamento ou troca de função remove acessos no mesmo dia.</li>
+        <li>Contas de administrador separadas das contas do dia a dia.</li>
+        <li>Registros (logs) de acesso monitorados para detectar comportamento suspeito.</li>
+        <li>Servidores segmentados em redes separadas, com firewall e atualizações de segurança em dia.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary><span class="n">5</span>Backups regulares</summary>
+      <ul>
+        <li>Regra 3-2-1: três cópias, em duas mídias diferentes, uma delas fora da empresa (e isolada da rede principal).</li>
+        <li>Backup diário incremental e semanal completo; backups criptografados.</li>
+        <li>Teste de restauração a cada trimestre, com tempo medido e registrado.</li>
+        <li>Pelo menos uma cópia imutável, que ransomware não consiga apagar.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary><span class="n">6</span>Treinamento e conscientização</summary>
+      <ul>
+        <li>Treinamento na admissão e reciclagem a cada 6 meses: phishing, engenharia social, senhas e dispositivos.</li>
+        <li>Simulações de phishing periódicas, sem punição; quem erra recebe orientação.</li>
+        <li>Canal simples para reportar e-mails ou situações suspeitas. Relatar rápido é sempre a atitude certa.</li>
+        <li>Treinamento extra para administradores e áreas que lidam com dados de clientes.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary><span class="n">7</span>Dispositivos corporativos</summary>
+      <ul>
+        <li>Gerenciados pela TI: inventário, antivírus/EDR, atualizações automáticas e disco criptografado.</li>
+        <li>Bloqueio automático de tela em 5 minutos; usuários comuns não têm permissão de administrador local.</li>
+        <li>Proibido instalar software não autorizado ou usar o equipamento para fins pessoais de risco.</li>
+        <li>Perda ou roubo deve ser comunicado em até 1 hora, para bloqueio e limpeza remota.</li>
+        <li>Mídias USB desconhecidas bloqueadas por padrão.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary><span class="n">8</span>Dispositivos pessoais (BYOD)</summary>
+      <ul>
+        <li>Permitidos apenas para e-mail e aplicativos corporativos, após cadastro na TI.</li>
+        <li>Exigem bloqueio por senha ou biometria, sistema atualizado e aplicativo de gerenciamento que isola os dados da empresa (container).</li>
+        <li>Dados de clientes e projetos não podem ser baixados nem salvos no aparelho pessoal.</li>
+        <li>Dispositivos com root/jailbreak são proibidos. Em caso de perda ou desligamento, apenas os dados corporativos são apagados remotamente.</li>
+        <li>Redes Wi-Fi públicas só com VPN ativa.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary><span class="n">9</span>Resposta a incidentes</summary>
+      <ul>
+        <li>Quem notar algo suspeito avisa a equipe de segurança imediatamente.</li>
+        <li>Fases: detectar, conter, erradicar, recuperar e aprender com o ocorrido (relatório pós-incidente).</li>
+        <li>Clientes e autoridades são avisados conforme a LGPD quando houver risco aos dados pessoais.</li>
+        <li>Fornecedores e terceiros seguem as mesmas regras por contrato.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section id="justificativas" class="block">
+    <h2>Por que escolhemos estas medidas</h2>
+    <div class="why">
+      <article><h3>Senhas e MFA</h3><p>Credenciais roubadas ou fracas são a porta de entrada mais comum de invasões. Com um segundo fator, uma senha vazada sozinha deixa de ser suficiente.</p></article>
+      <article><h3>Criptografia</h3><p>Se um invasor passar pelas outras barreiras, dados criptografados continuam ilegíveis. Reduz o dano e ajuda a cumprir a LGPD.</p></article>
+      <article><h3>Menor privilégio</h3><p>Limita o estrago de uma conta comprometida e impede que um erro interno exponha dados de todos os clientes.</p></article>
+      <article><h3>Backups 3-2-1</h3><p>Garantem que a empresa se recupere de ransomware, falhas ou erro humano sem pagar resgate.</p></article>
+      <article><h3>Treinamento</h3><p>Muitos ataques começam com uma pessoa enganada, não com uma falha técnica. Pessoas treinadas funcionam como sensores de ataque.</p></article>
+      <article><h3>Dispositivos</h3><p>Notebooks e celulares fora do controle são o elo mais fraco. Gerenciar os corporativos e isolar os pessoais mantém a flexibilidade sem abrir mão da proteção.</p></article>
+    </div>
+    <p class="note">A estratégia segue o conceito de defesa em camadas: nenhuma medida é perfeita sozinha, mas juntas forçam o atacante a vencer várias barreiras. Está alinhada às boas práticas da ISO/IEC 27001 e à LGPD (Lei 13.709/2018).</p>
+  </section>
+
+  <section id="teste" class="block narrow">
+    <h2>Teste sua senha</h2>
+    <p>Digite uma senha para ver se ela atenderia à nossa política. Nada é enviado ou salvo: a verificação acontece só no seu navegador. Não digite uma senha real que você usa.</p>
+    <label for="pw">Senha de teste</label>
+    <input id="pw" type="text" autocomplete="off" spellcheck="false" placeholder="Ex.: cafe-com-bolo-na-chuva-82">
+    <div class="meter" aria-hidden="true"><i id="bar"></i></div>
+    <p id="verdict" role="status" aria-live="polite">Aguardando digitação.</p>
+    <ul id="checks" class="checks"></ul>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Equipe de Segurança da Informação</strong></p>
+  <p>Daniele Medina · Giulia Hellen · André Alves · Lucas Campos </p>
+  <p class="small">Trabalho acadêmico com empresa fictícia (TechProz Inc).</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
